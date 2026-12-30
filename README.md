@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![I'm learning at DataTalks.Club](https://datatalks.club/images/badges/dtc-community-member.png)](https://datatalks.club/)
+
 <!--
 **janras747/janras747** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
